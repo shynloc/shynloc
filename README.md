@@ -55,18 +55,18 @@ I run an automotive tuning business and independently design and build software.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shynloc&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=percentile&amp;include_all_commits=true&amp;theme=github_dark_dimmed">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=shynloc&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=percentile&amp;include_all_commits=true&amp;theme=default">
-    <img height="165" alt="Tao's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=shynloc&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=percentile&amp;include_all_commits=true&amp;theme=default">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shynloc&amp;theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shynloc&amp;theme=github">
+    <img height="165" alt="Tao's public GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shynloc&amp;theme=github">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shynloc&amp;layout=compact&amp;hide_border=true&amp;langs_count=6&amp;theme=github_dark_dimmed">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shynloc&amp;layout=compact&amp;hide_border=true&amp;langs_count=6&amp;theme=default">
-    <img height="165" alt="Most-used public repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shynloc&amp;layout=compact&amp;hide_border=true&amp;langs_count=6&amp;theme=default">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shynloc&amp;theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shynloc&amp;theme=github">
+    <img height="165" alt="Public repositories by language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shynloc&amp;theme=github">
   </picture>
 </p>
 
-<sub>Language cards describe public repository code by file size; they are not a claim of proficiency.</sub>
+<sub>Statistics summarize public GitHub activity; the language card counts repositories and is not a claim of proficiency.</sub>
 
 ---
 
