@@ -1,32 +1,47 @@
 ![Tao Jin · ACKS Studio。海边公路上的改装车，路标接上了剪辑时间线。](assets/garage.svg)
 
-**你好，我是金涛。** 我开改装店，也写代码。最近，我给自己做了一套从提词到剪片的口播工具。
+# 金涛　Tao Jin
 
-I run a car tuning shop and build software for creators. [English](README.en.md)
+**汽车改装店主 · 独立开发者 · AI³ 立方联合发起人**
+
+[个人网站](https://jintao.co.uk/)　·　[朝夕见闻志](https://jintaoblog.com/)　·　[English profile](README.en.md)
+
+## 个人简介
+
+我曾在英国学习财务、金融与国际商业，长期从事汽车后市场的经营与销售管理。除经营汽车改装门店外，我还带领过销售团队，负责客户咨询与产品交付，并参与新能源车主服务。
+
+在 **ACKS Studio**，我独立开发 AI 创作、知识管理与办公自动化工具。我将整理技术资料、制作产品演示视频和交付客户文件的经验融入产品设计，重视本地数据管理和用户对分享权限的控制。
+
+作为 **AI³ 立方** 联合发起人，我参与社群的技术交流与影像创作，并在个人博客《朝夕见闻志》撰写汽车行业观察和软件开发手记。
+
+## 代表项目
+
+<table>
+  <thead><tr><th width="76">领域</th><th>项目与应用</th></tr></thead>
+  <tbody>
+    <tr><td>视频制作</td><td><a href="https://github.com/shynloc/talking-head-studio">Talking Head Studio</a> 支持提词、粗剪、字幕和多轨导出。<a href="https://github.com/shynloc/acks-video-visionbuddy">VisionBuddy</a> 根据口播内容逐句匹配演示画面。</td></tr>
+    <tr><td>视觉设计</td><td><a href="https://github.com/shynloc/imagent-studio-public">Imagent Studio</a> 统一管理参考图、提示词与生成作品。<a href="https://visionpedia.acks.com.cn/designlabs/">Visionpedia Design Labs</a> 提供网页排版实验与设计系统导出。</td></tr>
+    <tr><td>文件管理</td><td><a href="https://github.com/shynloc/ACKS-R2-SPACE">ACKS R2 SPACE</a> 基于 Cloudflare R2 提供自托管文件存储、访问控制与 MCP 接口。</td></tr>
+    <tr><td>文档处理</td><td><a href="https://github.com/shynloc/ACKS-Office-Suite-Simplify">ACKS Office Suite</a> 提供统一的 Python 接口，供 AI 智能体读写 Word、Excel、PowerPoint 和 PDF 文件。</td></tr>
+    <tr><td>智能体</td><td><a href="https://github.com/shynloc/Hermes-Agent-QQ-Plugin">Hermes Agent QQ</a> 支持通过 QQ 消息与 Hermes Agent 交互。</td></tr>
+  </tbody>
+</table>
 
 <!-- showcase:start -->
 
-## 讲到旋钮，镜头给谁？
+## 作品选登
 
-<a href="https://dshdisk.acks.com.cn/releases/creator-skills/2026-11/index.html#case"><img align="right" width="38%" src="assets/case.webp" alt="播放 90 秒案例《讲到旋钮，镜头给谁？》"></a>
+<a href="https://dshdisk.acks.com.cn/releases/creator-skills/2026-11/index.html#case"><img align="right" width="30%" src="assets/visionbuddy.webp" alt="Talking Head Studio × VisionBuddy"></a>
 
-录教程时，我说「拧一下这个旋钮」。可镜头一直对着人，谁知道是哪个旋钮？
+**Talking Head Studio × VisionBuddy**　口播视频制作
 
-我用 [Talking Head Studio](https://github.com/shynloc/talking-head-studio) 剪口播，再用 [VisionBuddy](https://github.com/shynloc/acks-video-visionbuddy) 给这句话配上特写。讲到这里，麦克风占满屏幕，讲解的人退到一角。
+以麦克风操作教学为例，展示从口播粗剪、字幕校对到演示画面同步的制作流程。
 
-**[▶ 看 90 秒成片](https://dshdisk.acks.com.cn/releases/creator-skills/2026-11/index.html#case)**　·　[试试逐句配画面](https://videobuddy.acks.com.cn/desk/)<br clear="right">
+[观看 90 秒案例](https://dshdisk.acks.com.cn/releases/creator-skills/2026-11/index.html#case)　·　[访问 VisionBuddy](https://videobuddy.acks.com.cn/desk/)<br clear="right">
 
 <!-- showcase:end -->
 
-## 还有几件顺手的工具
-
-- **[ACKS R2 SPACE](https://github.com/shynloc/ACKS-R2-SPACE)**　把文件放在自己的 Cloudflare 账号里，发给客户的分享链接随时能撤回。
-- **[Imagent Studio](https://github.com/shynloc/imagent-studio-public)**　把喜欢的图和提示词收在一起，下次创作时，接着上次的思路试。
-- **[Visionpedia Design Labs](https://visionpedia.acks.com.cn/designlabs/)**　换上自己的标题，试试不同版式，再把选好的设计交给 Agent。
-
-还有 [ACKS Office Suite](https://github.com/shynloc/ACKS-Office-Suite-Simplify) · [Hermes Agent QQ](https://github.com/shynloc/Hermes-Agent-QQ-Plugin)
-
-## 最近发布
+## 版本发布
 
 <!-- releases:start -->
 
@@ -36,7 +51,7 @@ I run a car tuning shop and build software for creators. [English](README.en.md)
 
 <!-- releases:end -->
 
-## 最近写的文章
+## 近期文章
 
 <!-- writing:start -->
 
@@ -46,8 +61,6 @@ I run a car tuning shop and build software for creators. [English](README.en.md)
 
 <!-- writing:end -->
 
-**改装店手记**　[一家改装店，一年最多能挣多少钱？](https://jintaoblog.com/posts/81.html)　我把洗车、贴膜和改装维修的账摊开算了一遍。
-
 ---
 
-[个人网站](https://jintao.co.uk/)　·　[朝夕见闻志](https://jintaoblog.com/)　·　[X @shynloc](https://x.com/shynloc)　·　[全部仓库](https://github.com/shynloc?tab=repositories)
+[全部仓库](https://github.com/shynloc?tab=repositories)　·　[汽车行业专栏](https://jintaoblog.com/posts/category/cars)　·　[X @shynloc](https://x.com/shynloc)

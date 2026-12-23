@@ -1,28 +1,45 @@
 ![Tao Jin · ACKS Studio. A custom coupe on a coast road that turns into a video timeline.](assets/garage.svg)
 
-**Hi, I’m Tao Jin.** I run a car tuning shop, write software and make videos. Lately, I’ve been building the tools I wish I had when I started filming tutorials. [中文](README.md)
+# Tao Jin　金涛
+
+**Automotive entrepreneur · Independent software developer · Co-founder of AI³**
+
+[Personal website](https://jintao.co.uk/) · [Blog](https://jintaoblog.com/) · [中文简介](README.md)
+
+## Professional background
+
+I studied finance, financial management and international business in the UK. My career in the automotive aftermarket spans running a car tuning shop, leading a sales team and managing customer enquiries and product delivery. I have also worked on services for electric vehicle owners.
+
+At **ACKS Studio**, I develop software for AI-assisted media production, knowledge management and office automation. My projects address practical needs in my own work, from organising industry research and producing video tutorials to delivering files to clients.
+
+As a co-founder of **AI³**, I contribute to the community’s creative projects and technical discussions. I write about the automotive industry, software development and video production on my Chinese-language blog, *朝夕见闻志*.
+
+## Selected projects
+
+<table>
+  <thead><tr><th width="88">Field</th><th>Projects and applications</th></tr></thead>
+  <tbody>
+    <tr><td>Video</td><td><a href="https://github.com/shynloc/talking-head-studio">Talking Head Studio</a> combines a teleprompter, rough cuts, subtitles and multitrack export. <a href="https://github.com/shynloc/acks-video-visionbuddy">VisionBuddy</a> matches visuals to individual lines of narration.</td></tr>
+    <tr><td>Visual design</td><td><a href="https://github.com/shynloc/imagent-studio-public">Imagent Studio</a> organises references, prompts and generated images. <a href="https://visionpedia.acks.com.cn/designlabs/">Visionpedia Design Labs</a> supports layout experiments and design system exports.</td></tr>
+    <tr><td>Storage</td><td><a href="https://github.com/shynloc/ACKS-R2-SPACE">ACKS R2 SPACE</a> provides self-hosted file storage, access controls and an MCP interface on Cloudflare R2.</td></tr>
+    <tr><td>Office tools</td><td><a href="https://github.com/shynloc/ACKS-Office-Suite-Simplify">ACKS Office Suite</a> gives Python applications and AI agents a common interface for Word, Excel, PowerPoint and PDF files.</td></tr>
+    <tr><td>AI agents</td><td><a href="https://github.com/shynloc/Hermes-Agent-QQ-Plugin">Hermes Agent QQ</a> connects Hermes Agent to QQ for messaging.</td></tr>
+  </tbody>
+</table>
 
 <!-- showcase:start -->
 
-## When I say “turn the knob,” what should you see?
+## Featured work
 
-<a href="https://dshdisk.acks.com.cn/releases/creator-skills/2026-11/index.html#case"><img align="right" width="38%" src="assets/case.webp" alt="Watch the 90-second microphone tutorial demo in Chinese"></a>
+<a href="https://dshdisk.acks.com.cn/releases/creator-skills/2026-11/index.html#case"><img align="right" width="30%" src="assets/visionbuddy.webp" alt="Talking Head Studio × VisionBuddy"></a>
 
-A close-up of the microphone would help. Especially if it has more than one knob.
+**Talking Head Studio × VisionBuddy**　Video production
 
-I cut the narration in [Talking Head Studio](https://github.com/shynloc/talking-head-studio) and use [VisionBuddy](https://github.com/shynloc/acks-video-visionbuddy) to match a shot to that line. The presenter moves into the corner and the microphone fills the frame.
+A microphone tutorial illustrates the workflow from a rough cut and subtitle review to synchronising demonstration footage with the narration.
 
-**[▶ Watch the 90-second demo](https://dshdisk.acks.com.cn/releases/creator-skills/2026-11/index.html#case)** · [Try VisionBuddy](https://videobuddy.acks.com.cn/desk/) (Chinese)<br clear="right">
+[Watch the 90-second demo](https://dshdisk.acks.com.cn/releases/creator-skills/2026-11/index.html#case) · [VisionBuddy](https://videobuddy.acks.com.cn/desk/)<br clear="right">
 
 <!-- showcase:end -->
-
-## More tools from my desk
-
-- **[ACKS R2 SPACE](https://github.com/shynloc/ACKS-R2-SPACE)** keeps files in your own Cloudflare account and lets you revoke links you’ve shared with clients.
-- **[Imagent Studio](https://github.com/shynloc/imagent-studio-public)** keeps reference images and prompts together so you can pick up where you left off.
-- **[Visionpedia Design Labs](https://visionpedia.acks.com.cn/designlabs/)** lets you try layouts with your own headlines and hand the design to an agent.
-
-Also on GitHub [ACKS Office Suite](https://github.com/shynloc/ACKS-Office-Suite-Simplify) · [Hermes Agent QQ](https://github.com/shynloc/Hermes-Agent-QQ-Plugin)
 
 ## Recently shipped
 
@@ -44,8 +61,6 @@ Also on GitHub [ACKS Office Suite](https://github.com/shynloc/ACKS-Office-Suite-
 
 <!-- writing:end -->
 
-**Garage notes**　[How much can a tuning shop make in a year?](https://jintaoblog.com/posts/81.html) I ran the numbers for washes, wraps, repairs and custom jobs. (Chinese)
-
 ---
 
-[Website](https://jintao.co.uk/) · [Blog](https://jintaoblog.com/) · [X @shynloc](https://x.com/shynloc) · [All repositories](https://github.com/shynloc?tab=repositories)
+[All repositories](https://github.com/shynloc?tab=repositories) · [Automotive articles](https://jintaoblog.com/posts/category/cars) · [X @shynloc](https://x.com/shynloc)
