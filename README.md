@@ -1,4 +1,7 @@
-![Tao Jin · ACKS Studio。海边公路上的改装车，路标接上了剪辑时间线。](assets/garage.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/garage.svg">
+  <img src="assets/garage-drive.svg" width="100%" alt="Tao Jin · ACKS Studio。改装车沿海岸公路行驶，下方是动态剪辑时间线。">
+</picture>
 
 # 金涛　Tao Jin
 

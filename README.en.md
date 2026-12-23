@@ -1,4 +1,7 @@
-![Tao Jin · ACKS Studio. A custom coupe on a coast road that turns into a video timeline.](assets/garage.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/garage.svg">
+  <img src="assets/garage-drive.svg" width="100%" alt="Tao Jin · ACKS Studio. A custom coupe drives along the coast above a moving editing timeline.">
+</picture>
 
 # Tao Jin　金涛
 
