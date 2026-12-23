@@ -1,0 +1,58 @@
+name: Refresh profile
+on:
+  schedule:
+    - cron: '23 4,10,16,22 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'showcase.json'
+      - 'scripts/**'
+      - '.github/workflows/profile.yml'
+
+permissions:
+  contents: write
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'shynloc/shynloc' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - name: Test rendering and rotation
+        run: python3 -B -m unittest discover -s scripts
+      - name: Read public releases, WordPress and the weekly selection
+        id: render
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          status=0
+          python3 -B scripts/refresh.py || status=$?
+          if [ "$status" -eq 2 ]; then
+            echo 'partial=true' >> "$GITHUB_OUTPUT"
+          else
+            exit "$status"
+          fi
+      - name: Publish only changed profiles
+        run: |
+          git add -- README.md README.en.md
+          if git diff --cached --quiet; then
+            echo 'Both profiles are current.'
+            exit 0
+          fi
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "docs: refresh public profile"
+          git push origin HEAD:main
+      - name: Flag unavailable sources for retry
+        if: steps.render.outputs.partial == 'true'
+        run: |
+          echo "::error::Kept previous data for missing sources. Check the warnings above."
+          exit 1
