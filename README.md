@@ -1,7 +1,13 @@
-<picture>
+<div>
+<a href="assets/garage-drive.svg#gh-light-mode-only"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/garage.svg">
   <img src="assets/garage-drive.svg" width="100%" alt="Tao Jin · ACKS Studio。改装车沿海岸公路行驶，下方是动态剪辑时间线。">
-</picture>
+</picture></a>
+<a href="assets/garage-night.svg#gh-dark-mode-only"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/garage-night-still.svg">
+  <img src="assets/garage-night.svg" width="100%" alt="Tao Jin · ACKS Studio。月光下的海岸公路，车灯照亮前方，繁星与音轨一同闪动。">
+</picture></a>
+</div>
 
 # 金涛　Tao Jin
 

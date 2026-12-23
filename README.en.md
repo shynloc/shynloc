@@ -1,7 +1,13 @@
-<picture>
+<div>
+<a href="assets/garage-drive.svg#gh-light-mode-only"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/garage.svg">
   <img src="assets/garage-drive.svg" width="100%" alt="Tao Jin · ACKS Studio. A custom coupe drives along the coast above a moving editing timeline.">
-</picture>
+</picture></a>
+<a href="assets/garage-night.svg#gh-dark-mode-only"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/garage-night-still.svg">
+  <img src="assets/garage-night.svg" width="100%" alt="Tao Jin · ACKS Studio. A coupe drives the moonlit coast with its headlights on, above a moving editing timeline.">
+</picture></a>
+</div>
 
 # Tao Jin　金涛
 
